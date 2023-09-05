@@ -1,3 +1,3 @@
 testt
 
-![sas](resources/imgplc.png)
+![sas](imgplc.png)
