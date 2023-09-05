@@ -1,3 +1,3 @@
 testt
 
-![sas](runbooks/resources/imgplc.png)
+![sas](resources/imgplc.png)
